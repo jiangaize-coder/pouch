@@ -1,4 +1,4 @@
-# session-pack
+# pouch · 一小袋
 
 > 说一句「打包会话」，Agent 就把当前对话打包成 zip 放到桌面，拖给朋友就能分享。
 
@@ -7,9 +7,9 @@ An [Antigravity](https://antigravity.google) skill that exports the **current ag
 ## 安装
 
 ```bash
-git clone https://github.com/jiangaize-coder/session-pack ~/.agents/skills/session-pack
+git clone https://github.com/jiangaize-coder/pouch ~/.agents/skills/pouch
 # 或者放到全局目录
-git clone https://github.com/jiangaize-coder/session-pack ~/.gemini/config/skills/session-pack
+git clone https://github.com/jiangaize-coder/pouch ~/.gemini/config/skills/pouch
 ```
 
 只依赖 Python 3 标准库，无需安装任何包。
@@ -18,8 +18,8 @@ git clone https://github.com/jiangaize-coder/session-pack ~/.gemini/config/skill
 
 在任意会话里对 Agent 说：
 
-- 「打包会话」/「打包这次 session」/「导出对话」
-- "pack session" / "export this chat"
+- 「一小袋」/「打包会话」/「打包这次 session」/「导出对话」
+- "pouch" / "pack session" / "export this chat"
 
 桌面上就会出现 `session-<标题>-<时间>.zip`。
 

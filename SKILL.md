@@ -1,16 +1,16 @@
 ---
-name: session-pack
-description: 一键把当前 Agent 会话（session）打包成 zip 放到桌面，方便拖拽分享。用户说「打包会话」「打包 session」「导出会话」「把这次对话打包」「pack session」「export session」时立即使用。
+name: pouch
+description: 一键把当前 Agent 会话（session）打包成 zip 放到桌面，方便拖拽分享。用户说「一小袋」「装一小袋」「pouch」「打包会话」「打包 session」「导出会话」「把这次对话打包」「pack session」「export session」时立即使用。
 ---
 
-# session-pack
+# pouch（一小袋）
 
 把**当前会话**打包成桌面上的一个 zip。
 
 ## 执行（一步到位，不要追问）
 
 ```bash
-python3 ~/.agents/skills/session-pack/scripts/pack_session.py --id <当前 Conversation ID>
+python3 ~/.agents/skills/pouch/scripts/pack_session.py --id <当前 Conversation ID>
 ```
 
 - `<当前 Conversation ID>`：取系统提示里的 Conversation ID（或 Artifact Directory 路径最后一段）。拿不到就省略 `--id`，脚本会自动选最近活跃的会话。
